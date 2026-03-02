@@ -63,22 +63,23 @@ cd Fit-Track
 ```
 2️ Backend Setup
 ```bash
-cd backend
-npm install
-npm start
 
 Create a .env file in the backend folder:
 in .env folder add following content:
 
-MONGO_URI=your_mongodb_connection_string
 PORT=3001
+MONGO_URI=your_mongodb_connection_string
+
+cd backend
+npm install
+npm run dev
 ```
 
 3️ Frontend Setup
 ```bash
 cd frontend
 npm install
-npm start
+npm run dev
 ```
 ---
 

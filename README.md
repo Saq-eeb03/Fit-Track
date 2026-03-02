@@ -18,7 +18,7 @@ The project focuses on **simplicity, scalability, and real-world usability**, ma
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 - React.js
